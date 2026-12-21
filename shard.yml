@@ -1,0 +1,10 @@
+name: ara3799
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Time, Calendars & Cycles Hub — searchable catalog of the 99 ARA 37xx time, calendars and cycles agents with live links (ARA 3799, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3799:
+    main: src/main.cr
